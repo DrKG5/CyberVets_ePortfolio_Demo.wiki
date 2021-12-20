@@ -1,4 +1,4 @@
-** ** Welcome to the CyberVets_ePortfolio_Demo wiki!****
+**Welcome to the CyberVets_ePortfolio_Demo wiki!**
 
 The wiki feature is perfect for your 'reflective journal'. Not only can you easily type your journal entries here, but you can also import links, and embed images here if needed. 
 
