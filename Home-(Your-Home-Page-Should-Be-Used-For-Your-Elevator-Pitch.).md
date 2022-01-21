@@ -10,3 +10,6 @@ Here are a few ideas to get you started:
 Writing a reflective journal is a practice that has a huge WIIFM factor! The benefits are commensurate with the effort put into developing it. Enjoy the process! 
 
 If you have questions or concerns, reach out to anyone on the CyberVets Admin Team!
+
+
+*******USE THIS PAGE AS YOUR ELEVATOR PITCH.*******
